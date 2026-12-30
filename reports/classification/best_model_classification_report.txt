@@ -1,0 +1,11 @@
+Best Model: XGBoost
+Decision Threshold: 0.630353
+
+                       precision    recall  f1-score   support
+
+On-time / Not Delayed       0.95      0.89      0.92     13297
+              Delayed       0.29      0.50      0.37      1174
+
+             accuracy                           0.86     14471
+            macro avg       0.62      0.70      0.64     14471
+         weighted avg       0.90      0.86      0.88     14471

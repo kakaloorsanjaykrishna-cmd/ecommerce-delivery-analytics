@@ -1,0 +1,10 @@
+metric,value
+total_orders,96470.0
+on_time_orders,88644.0
+delayed_orders,7826.0
+on_time_rate_pct,91.89
+delay_rate_pct,8.11
+average_actual_delivery_days,12.56
+median_actual_delivery_days,10.22
+average_estimated_delivery_days,23.74
+average_delivery_variance_days,-11.18

@@ -1,0 +1,15 @@
+feature,unique_values,most_frequent,missing_values
+order_id,96470,00010242fe8c5a6d1ba2dd792cb16214,0
+customer_id,96470,00012a2ce6f8dcda20d059ce98491703,0
+order_status,1,delivered,0
+order_purchase_timestamp,95948,2017-11-20 10:59:08,0
+order_approved_at,88267,2018-02-27 04:31:10,14
+order_delivered_carrier_date,80106,2018-05-09 15:48:00,1
+order_delivered_customer_date,95658,2016-10-27 17:32:07,0
+order_estimated_delivery_date,445,2017-12-20,0
+customer_unique_id,93350,8d50f5eadf50201ccdcedfb9e2ac8455,0
+customer_city,4085,sao paulo,0
+customer_state,27,SP,0
+first_purchase_date,91009,2018-06-11 03:31:04,0
+dominant_category,72,bed_bath_table,0
+purchase_month_name,12,August,0

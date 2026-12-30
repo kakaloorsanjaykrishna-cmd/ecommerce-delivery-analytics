@@ -1,0 +1,11 @@
+statistic,value
+count,96470.0
+mean,12.56
+median,10.22
+standard_deviation,9.55
+minimum,0.53
+25_percentile,6.77
+50_percentile,10.22
+75_percentile,15.72
+maximum,209.63
+skewness,3.83

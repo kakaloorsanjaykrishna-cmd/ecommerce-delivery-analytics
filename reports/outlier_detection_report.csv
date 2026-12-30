@@ -1,0 +1,6 @@
+dataset,column,total_records,q1,q3,iqr,lower_bound,upper_bound,outlier_count,outlier_percentage
+olist_order_items_dataset.csv,price,112650,39.9,134.9,95.0,-102.6,277.4,8427,7.48
+olist_order_items_dataset.csv,freight_value,112650,13.08,21.15,8.07,0.975,33.255,12134,10.77
+olist_order_payments_dataset.csv,payment_value,103886,56.79,171.8375,115.0475,-115.7813,344.4088,7981,7.68
+olist_order_payments_dataset.csv,payment_installments,103886,1.0,4.0,3.0,-3.5,8.5,6313,6.08
+olist_order_reviews_dataset.csv,review_score,99224,4.0,5.0,1.0,2.5,6.5,14575,14.69
